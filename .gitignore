@@ -1,0 +1,17 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Claude Code local settings (may contain secrets)
+.claude/
+
+# OS
+.DS_Store
+
+# Secrets
+.env

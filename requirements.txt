@@ -1,0 +1,23 @@
+# Direct top-level dependencies for the retail-leading-indicator study.
+# Pinned to the versions used during the analysis. Reproduce with:
+#   python3.11 -m venv .venv
+#   .venv/bin/pip install -r requirements.txt
+#
+# Core analysis stack is pandas/numpy/matplotlib/statsmodels/scikit-learn;
+# jupyter/ipykernel/nbformat/nbconvert are added for the notebooks.
+
+# Core analysis stack
+pandas==3.0.3
+numpy==2.4.4
+matplotlib==3.10.9
+statsmodels==0.14.6
+scikit-learn==1.8.0
+
+# Notebook execution
+jupyter==1.1.1
+ipykernel==7.2.0
+nbformat==5.10.4
+nbconvert==7.17.1
+
+# Used by scripts/data_pull.py for ALFRED + SEC EDGAR
+requests==2.34.0
